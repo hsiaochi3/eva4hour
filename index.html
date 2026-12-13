@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>教學與評量四小時教材</title>
+<meta name="claude:search" content="四小時的教育學課程教材網站，整合教學方法、測驗與評量、信度效度、多元評量與試題分析。學員可依小時閱讀重點，並直接作答歷屆幼兒園教師資格考選擇題、看到解答，也能練習試題分析計算與綜合題寫作。版面為黑白極簡風格、細線框與藍色重點，像一份現代的線上課程入口。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+TC:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0b0b0c);--ink:light-dark(#111111,#f2f2f2);--mute:light-dark(#666666,#9a9a9a);
+--surf:light-dark(#f5f5f5,#18181a);--line:light-dark(#e5e5e5,#2a2a2d);--acc:light-dark(#0066ff,#4d94ff);--accbg:light-dark(#eef4ff,#0f1d33);
+--ok:light-dark(#0a7a3d,#4cc98a);--okbg:light-dark(#effaf3,#0f2418);--no:light-dark(#c62828,#ff7b72);--nobg:light-dark(#fdf1f1,#2a1212)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 Inter,"Noto Sans TC",Helvetica,Arial,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+a{color:var(--acc);text-decoration:none}a:hover{text-decoration:underline}
+h1,h2,h3,h4{line-height:1.2;margin:0;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+nav.top{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .wrap{display:flex;gap:2px;overflow-x:auto;align-items:center;height:60px}
+nav.top .brand{flex:none;font-weight:700;color:var(--ink);margin-right:auto;padding-right:24px}
+nav.top a{flex:none;color:var(--mute);padding:8px 12px;font-size:14px;font-weight:500;border-radius:6px}
+nav.top a:hover,nav.top a:focus-visible{color:var(--ink);text-decoration:none;outline:none;background:var(--surf)}
+nav.top a.on{color:var(--acc)}
+header.hero{padding:120px 0 96px}
+.hero h1{font-size:clamp(40px,6.4vw,72px);font-weight:800;line-height:1.05;letter-spacing:-.03em}
+.hero p.sub{font-size:19px;color:var(--mute);margin:24px 0 0;max-width:40em}
+.hero .row{display:flex;flex-wrap:wrap;gap:20px;align-items:center;margin-top:40px}
+.cta{display:inline-flex;align-items:center;gap:8px;background:var(--acc);color:#fff;font-weight:600;font-size:16px;padding:0 24px;height:48px;border-radius:8px}
+.cta:hover{text-decoration:none;filter:brightness(1.08)}
+.hero .by{font-size:14px;color:var(--mute)}
+.hero .lost{font-size:14px;color:var(--mute);margin-top:16px}
+.feat{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.feat>div{border-right:1px solid var(--line);border-bottom:1px solid var(--line);padding:32px 28px}
+.feat .k{font-size:13px;color:var(--acc);font-weight:600}
+.feat h3{font-size:20px;margin:10px 0 8px}
+.feat p{margin:0;color:var(--mute);font-size:15px}
+.path{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin-top:64px;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.path a{display:block;padding:24px;color:var(--ink);border-right:1px solid var(--line)}
+.path a:last-child{border-right:0}
+.path a:hover{background:var(--surf);text-decoration:none}
+.path .n{font-size:13px;color:var(--mute);font-weight:600}
+.path .t{font-weight:700;font-size:18px;margin-top:6px}
+.path .d{font-size:14px;color:var(--mute);line-height:1.6;margin-top:6px}
+.path a:hover .t{color:var(--acc)}
+section.hour{padding:96px 0 24px;border-top:1px solid var(--line);margin-top:96px}
+.hour>.wrap>.head{margin-bottom:40px}
+.hour .big{font-size:13px;font-weight:600;color:var(--acc);margin-bottom:12px}
+.hour h2{font-size:clamp(30px,4.4vw,44px);font-weight:800;letter-spacing:-.025em}
+.hour .lead{color:var(--mute);margin:12px 0 0;font-size:18px;max-width:44em}
+.topic{margin:64px 0 0}
+.topic>h3{font-size:22px;font-weight:700;margin-bottom:20px}
+.topic>h3 small{font-size:14px;color:var(--mute);font-weight:500;margin-left:10px}
+.topic>p{color:var(--ink);max-width:60em}
+.g2,.g3,.g4{display:grid;gap:16px}
+.g2{grid-template-columns:repeat(2,minmax(0,1fr))}.g3{grid-template-columns:repeat(3,minmax(0,1fr))}.g4{grid-template-columns:repeat(4,minmax(0,1fr))}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:12px;padding:20px 22px}
+.card h4{font-size:17px;margin-bottom:8px}
+.card p,.card ul,.card ol{margin:6px 0 0;font-size:15px}
+.card ul,.card ol,.topic>ul,.topic>ol{padding-left:1.3em}
+.call{background:var(--surf);border-radius:12px;padding:18px 22px;margin-top:16px;font-size:15px}
+.call b:first-child{color:var(--acc)}
+.split{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:16px;align-items:start}
+.note{font-size:14px;color:var(--mute)}
+.formula{font:600 18px/1.4 Inter,"Noto Sans TC",sans-serif;text-align:center;background:var(--surf);border-radius:8px;padding:12px;margin-top:14px}
+.act{border:1px solid var(--acc);border-radius:12px;padding:20px 22px;margin-top:20px}
+.act h4{color:var(--acc);font-size:17px}
+textarea{width:100%;min-height:96px;font:16px/1.6 inherit;font-family:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:12px;margin-top:10px;resize:vertical}
+textarea:focus,input:focus,button:focus-visible{outline:2px solid var(--acc);outline-offset:1px}
+.links{display:grid;gap:0;border-top:1px solid var(--line)}
+.links a{display:block;padding:14px 0;border-bottom:1px solid var(--line);color:var(--ink)}
+.links a:hover{color:var(--acc);text-decoration:none}
+.links a span{display:block;font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+.quizhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:12px;margin:80px 0 20px}
+.quizhead h3{font-size:24px;font-weight:800}
+.score{font-size:14px;color:var(--mute)}
+.score b{color:var(--acc);font-size:18px}
+.qs{display:grid;gap:16px}
+.q,.oq{border:1px solid var(--line);border-radius:12px;padding:22px}
+.q .src,.oq .src{display:inline-block;font-size:12px;font-weight:600;color:var(--mute);background:var(--surf);border-radius:4px;padding:2px 8px;margin-bottom:10px}
+.q .stem{white-space:pre-line}
+.q .opts{display:grid;gap:8px;margin-top:14px}
+.q button.o{display:flex;gap:10px;text-align:left;font:inherit;font-size:15px;line-height:1.55;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 14px;cursor:pointer;min-height:44px}
+.q button.o:hover{border-color:var(--ink)}
+.q button.o .k{font-weight:600;flex:none;color:var(--mute)}
+.q button.o.right{background:var(--okbg);border-color:var(--ok)}
+.q button.o.wrong{background:var(--nobg);border-color:var(--no)}
+.q .fb{margin-top:10px;font-weight:600;font-size:15px}
+.q .fb.ok{color:var(--ok)}.q .fb.ng{color:var(--no)}
+.tools{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.btn{font:inherit;font-size:14px;font-weight:500;border:1px solid var(--line);background:var(--bg);color:var(--ink);border-radius:8px;padding:0 16px;height:40px;min-height:40px;cursor:pointer}
+.btn:hover{border-color:var(--ink)}
+.calc{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:16px}
+.calc label{font-size:13px;color:var(--mute);display:block;margin-bottom:4px}
+.calc input{width:100%;font:16px inherit;font-family:inherit;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);color:var(--ink);min-height:44px}
+.out{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.out .card .v{font-size:44px;font-weight:800;color:var(--ink);line-height:1.1;letter-spacing:-.02em}
+.bar{height:4px;background:var(--line);border-radius:2px;margin-top:12px;position:relative}
+.bar i{position:absolute;top:0;bottom:0;background:var(--acc);border-radius:2px}
+.oq .ctx{background:var(--surf);padding:14px 16px;border-radius:8px;margin:8px 0;font-size:15px}
+.oq ol{padding-left:1.4em;margin:12px 0 0}
+.oq li{margin-top:12px}
+.targets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:16px}
+.targets figure{margin:0;border:1px solid var(--line);border-radius:12px;padding:16px;text-align:center}
+.targets svg{width:100%;max-width:120px;height:auto}
+.targets figcaption{font-size:13px;color:var(--mute);margin-top:8px}
+.targets b{color:var(--ink);font-weight:600}
+footer{border-top:1px solid var(--line);color:var(--mute);padding:40px 0;margin-top:96px;font-size:14px}
+@media(max-width:900px){.g4,.calc{grid-template-columns:repeat(2,minmax(0,1fr))}.g3,.feat{grid-template-columns:minmax(0,1fr)}.split{grid-template-columns:minmax(0,1fr)}.path,.targets{grid-template-columns:repeat(2,minmax(0,1fr))}.path a:nth-child(2){border-right:0}.path a:nth-child(-n+2){border-bottom:1px solid var(--line)}header.hero{padding:72px 0 64px}nav.top .brand{display:none}}
+@media(max-width:600px){.g2,.g4,.calc,.out,.path{grid-template-columns:minmax(0,1fr)}.path a{border-right:0;border-bottom:1px solid var(--line)}.path a:last-child{border-bottom:0}section.hour{padding-top:64px;margin-top:64px}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="章節"><div class="wrap">
+<span class="brand">教學與評量</span><a href="#top">首頁</a><a href="#h1">第一小時｜教學的方法</a><a href="#h2">第二小時｜測量品質</a><a href="#h3">第三小時｜多元評量</a><a href="#h4">第四小時｜試題分析與實作</a><a href="#res">影片與資源</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap">
+<h1>教學與評量，四小時讀懂。</h1>
+<p class="sub">從教學設計、信度效度，到多元評量與試題分析，最後回到課堂決策。每一小時都附歷屆幼兒園教資考題，點選即見答案。</p>
+<div class="row"><a class="cta" href="#h1">開始第一小時 →</a><span class="by">阮孝齊　教育學系</span></div>
+<p class="lost">迷路了，就回到這一頁。</p>
+</div></header>
+
+<div class="wrap">
+<div class="feat">
+<div><div class="k">重點整理</div><h3>三份簡報，一條路徑</h3><p>L11、L12 與測驗評量講座合併，重複內容只留一次，依四小時排序。</p></div>
+<div><div class="k">考古題</div><h3>38 題即點即答</h3><p>112–115 年教資考與教甄選擇題放在對應單元，作答立即顯示正解。</p></div>
+<div><div class="k">實作</div><h3>算一題，寫一題</h3><p>難度與鑑別度計算工具，加上四組歷屆綜合題作答區，內容存在本機。</p></div>
+</div>
+<div class="path">
+<a href="#h1"><div class="n">第 1 小時</div><div class="t">教學的方法</div><div class="d">教學定義、教學模式、有效教學策略、常用教學法</div></a>
+<a href="#h2"><div class="n">第 2 小時</div><div class="t">測量品質</div><div class="d">測驗與評量、量尺、信度、效度、常模與標準分數</div></a>
+<a href="#h3"><div class="n">第 3 小時</div><div class="t">多元評量</div><div class="d">評量功能與類型、三環評量、實作與檔案評量、素養導向、Rubric</div></a>
+<a href="#h4"><div class="n">第 4 小時</div><div class="t">試題分析與實作</div><div class="d">難度、鑑別度、誘答力，歷屆綜合題實作</div></a>
+</div>
+</div>
+
+<!-- ================= HOUR 1 ================= -->
+<section class="hour" id="h1"><div class="wrap">
+<div class="head"><div class="big">第一小時</div><div><h2>教育的方法：教學</h2><p class="lead">什麼是教學、什麼不是教學？從教學模式到有效的教學策略。</p></div></div>
+
+<div class="topic"><h3>教學的定義</h3>
+<p>「教」指「上所施，下所效也」；「學」則指「效也」、「受人之教而效之也」。</p>
+<div class="g3">
+<div class="card"><h4>一、教學即成功</h4><p>Dewey：「教學之於學習，猶如賣之於買」。沒人買，也就沒人賣；沒人學，也就沒有教。</p><p>Ryle 主張「教學」是工作動詞，「學習」是成就動詞，兩者不可混淆。</p></div>
+<div class="card"><h4>二、教學即有意活動</h4><p>教學是一種有意的行為，其目的在引導學習。</p></div>
+<div class="card"><h4>三、教學即規範行為</h4><p>學者大致同意訓練和施教包含在教學中，而制約和灌輸是否包含在教學中，則見仁見智。</p></div>
+</div>
+<div class="g2" style="margin-top:14px">
+<div class="card"><h4>相近概念：訓練</h4><p>教學／訓練／操練：操練和教學的意義最遠。</p></div>
+<div class="card"><h4>相近概念：灌輸</h4><ol><li>方法：教師專制，不大允許學生討論或發問。</li><li>內容：灌輸必定涉及信念的傳授。</li><li>意圖：對於信念的種類不加限制。</li></ol></div>
+</div>
+</div>
+
+<div class="topic"><h3>教學的一般模式<small>教學設計四要素：Glaser</small></h3>
+<p>教學目標 → 起點行為（預估） → 教學程序（活動設計） → 教學評量，並以回饋環線串回每一個環節。</p>
+<div class="g2">
+<div class="card"><h4>壹、教學目標</h4><ol><li><b>選擇</b>：學生在單元開始前能做什麼、單元中與完成後應能做什麼。</li><li><b>分類</b>：Bloom 分為認知、情意、技能三領域。</li><li><b>分析</b>：重要刺激、重要反應、反應成功的效標。</li><li><b>詳述</b>：Mager 三要素（見右）。</li></ol></div>
+<div class="card"><h4>Mager《教學目標的準備》三要素</h4><ol><li><b>可觀察的行為</b>：寫出、解決、確認、口頭描述；避免「知道」「瞭解」「欣賞」。</li><li><b>條件</b>：時間限制、可用材料或設備、特別指示。</li><li><b>效標</b>：答對 70%、正確應用三項原則、15 分鐘內完成、十個中確認八個。</li></ol><p class="note">教學目標的功能是為了「設計」教學，而不是為了「告知」別人教學的意向。課綱語言則為「學習表現＋學習內容」。</p></div>
+<div class="card"><h4>貳、預估</h4><ol><li>對要學習的東西已知道多少（終點能力的預估）。</li><li>是否具備教學所需的行為能力（起點能力的預估）。</li><li>應為每一學生規定教學活動。</li></ol><p class="note">留意迷思概念，例如平行四邊形面積。</p></div>
+<div class="card"><h4>參、教學程序／肆、評鑑</h4><p>選擇教材、準備材料、設計程序。評鑑則使用測驗和工具，測量知識、技能和態度的獲得。學生未能完成目標時，從三方面找原因：</p><ol><li>學生準備不足，或目標不切實際。</li><li>未適當引發學習動機。</li><li>教學設計不當，或熟練時間不足。</li></ol></div>
+</div>
+<div class="call"><b>伍、回饋環線</b>　提供學生有關其學習進步的回饋。學生明白行為的結果，學習更為迅速，並能達到較高層次的表現。</div>
+</div>
+
+<div class="topic"><h3>有效的教學策略</h3>
+<p>影響學生學習成果的要素：學生因素（能力、發展層次、動機）、周遭環境（家庭、教室、同儕）、教師教學因素（教學時間、教學品質）。</p>
+<div class="g3">
+<div class="card"><h4>一、教師期望</h4><p>教師對個別學生的期望不同，經過一段時間前後一致的對待，會影響學生的成就與行為。期望高的學生較能達成較高層次，即自我應驗的預言、比馬龍效應。</p></div>
+<div class="card"><h4>二、較低認知層次策略</h4><ol><li>每日的複習</li><li>呈現新的教材：多舉實例、核對理解</li><li>實施指導的練習</li><li>提供回饋和校正</li><li>實施獨立的練習</li><li>每週及每月的複習</li></ol></div>
+<div class="card"><h4>三、較高認知層次策略</h4><ol><li>教師的發問和候答：封閉式與開放式</li><li>師生的多向溝通</li><li>學生的合作學習：每組不超過四人，異質分組</li><li>教師的反應：以回饋維持和擴展思考</li><li>座位安排：鼓勵而非限制互動</li></ol></div>
+</div>
+</div>
+
+<div class="topic"><h3>教學常用的方法</h3>
+<div class="g2">
+<div class="card"><h4>講述法</h4><ol><li>不宜太長，最好不超過二十分鐘</li><li>充分準備單元設計與教學資源</li><li>口齒清晰，速度不宜太快</li><li>用視聽媒體或挑戰性問題引起興趣</li><li>顧及學生能力及學習經驗</li><li>先扼要說明大綱及重點</li><li>注意動作及肢體語言</li><li>避免照本宣讀</li><li>講述後扼要總結</li><li>講述後宜有發問和討論</li></ol></div>
+<div class="card"><h4>討論法</h4><p>師生或學生之間就主題進行探討，各自提出看法，再形成多數人能接受的意見。教師是激勵者、協助者、引導者；花費時間較長，但學生投入、理解較深，能發展綜合、分析、歸納、評鑑能力。</p></div>
+<div class="card"><h4>發現式教學法</h4><p>源自蘇格拉底「產婆法」與孔子的對話。不告訴學生答案，讓學生自己「發現」答案、主動建構知識；亦稱探究式教學法。</p></div>
+<div class="card"><h4>創造思考教學法</h4><p>與創造性教學（教師有創意的教學）不同，目的在激發學生流暢、獨創、變通和精密的能力。策略如腦力激盪法、屬性列舉法。</p></div>
+</div>
+<div class="g4" style="margin-top:14px">
+<div class="card"><h4>設定明確目標</h4><p>目標愈明確、具體，學生愈能掌握方向。</p></div>
+<div class="card"><h4>激發學習動機</h4><p>引起、維持學習活動，並導向教師所設目標的內在歷程。</p></div>
+<div class="card"><h4>採用多樣方法</h4><p>沒有一種方法適用各學科，視學科性質調整。</p></div>
+<div class="card"><h4>給予適度期望</h4><p>避免低期望造成的自我應驗預言。</p></div>
+</div>
+<div class="g2" style="margin-top:14px">
+<div class="card"><h4>差異化教學的三個基礎</h4><ol><li>腦力研究：學習因素的探究</li><li>學習風格與多元智能：了解學生差異</li><li>真實性評量：在真實情境中了解學生所學</li></ol></div>
+<div class="card"><h4>個人化學習</h4><ol><li>以學生為中心：考量學生需求</li><li>過程彈性化：依學習過程調整</li><li>主動參與性：讓學生主動設計內容</li></ol></div>
+</div>
+<div class="act"><h4>課堂活動：目標與評量</h4><p>寫下一個你認為教學應該要完成的目標，並說明如何評量學生完成這個目標。（用 Mager 三要素檢查你的寫法）</p><textarea data-save="act-goal" placeholder="我的教學目標……／我會這樣評量……"></textarea><p class="note">內容只存在這台裝置的瀏覽器中。</p></div>
+</div>
+
+<div class="quizhead"><h3>考古題練習｜教學</h3><div class="tools"><span class="score" data-score="h1"></span><button class="btn" data-reset="h1">重新作答</button></div></div>
+<div class="qs" data-quiz="h1"></div>
+</div></section>
+
+<!-- ================= HOUR 2 ================= -->
+<section class="hour" id="h2"><div class="wrap">
+<div class="head"><div class="big">第二小時</div><div><h2>測量品質：信度、效度與常模</h2><p class="lead">把名詞分清楚，後面的統計才有意義；量尺決定能做哪些統計與解釋。</p></div></div>
+
+<div class="topic"><h3>測驗、測量、評定、評量</h3>
+<div class="g4">
+<div class="card"><h4>測量 measurement</h4><p>用工具與數字描述特質或屬性，不直接涉及價值判斷。例：身高、量表分數。</p></div>
+<div class="card"><h4>測驗 test</h4><p>針對代表性樣本進行系統程序，強調客觀性與標準化。例：智力、性向、成就測驗。</p></div>
+<div class="card"><h4>評定 rating</h4><p>蒐集、統整與解釋訊息，協助教師做判斷。常見於觀察、檢核與評分。</p></div>
+<div class="card"><h4>評量 assessment</h4><p>根據標準對表現做價值判斷，蒐集整合學生學習表現。例：真實、實作、卷宗評量。</p></div>
+</div>
+<div class="split" style="margin-top:14px">
+<div class="card"><h4>評量的意義</h4><ol><li>本質上是動態的歷程，方式可以彈性和多樣。</li><li>是瞭解學生學習結果的方式，有助於強化教師教學效能。</li><li>需有參考的衡量標準，作為判斷的依據。</li></ol></div>
+<div class="call" style="margin-top:0"><b>一句話</b>　我們不是太重視考試，是不重視考試。</div>
+</div>
+</div>
+
+<div class="topic"><h3>四種量尺</h3>
+<div class="g4">
+<div class="card"><h4>名義量尺</h4><p>僅用數字或文字分類，沒有大小與距離意義。例：性別、組別。</p></div>
+<div class="card"><h4>順序量尺</h4><p>具有大小或次序，相鄰單位不一定等距。例：名次、百分等級。</p></div>
+<div class="card"><h4>等距量尺</h4><p>單位距離相等，沒有絕對零點。例：溫度、智商。</p></div>
+<div class="card"><h4>比率量尺</h4><p>具備等距與絕對零點，可做倍數比較。例：年齡、時間、收入。</p></div>
+</div>
+</div>
+
+<div class="topic"><h3>信度 Reliability<small>分數是否穩定、一致、可預測</small></h3>
+<div class="g2">
+<div class="card"><h4>基本意義</h4><ol><li>信度高代表測驗結果較一致</li><li>分數越一致，受隨機誤差影響越小</li><li>同一位學生應得到前後一致的結果</li><li>信度是效度的必要條件，但不是充分條件</li></ol></div>
+<div class="card"><h4>真分數模式</h4><ol><li>實得分數＝真分數＋誤差分數</li><li>總變異＝真實變異＋誤差變異</li><li>信度＝真實變異佔總變異的比例</li><li>誤差越小，信度越高</li></ol></div>
+<div class="card"><h4>信度的性質</h4><ol><li>指結果的可靠性，不是工具本身永久可靠</li><li>每個信度係數只代表特定類型的一致性</li><li>信度高不保證測到正確特質</li><li>信度低時，效度必然受限制</li></ol></div>
+<div class="card"><h4>測量誤差</h4><p><b>系統誤差／偏誤</b>：以固定方式影響分數，例如題目偏向特定文化經驗，造成方向性偏差。</p><p><b>隨機誤差</b>：無規則影響分數，例如噪音、疲勞、猜測、評分不一致，是信度主要關心的誤差。</p></div>
+</div>
+<h4 style="margin:22px 0 10px;font-size:19px">影響信度的因素</h4>
+<div class="g4">
+<div class="card"><h4>測驗長度</h4><p>題目越多，內容越具代表性，但需避免疲勞。</p></div>
+<div class="card"><h4>分數分布</h4><p>全距越小，信度係數常下降；異質樣本較易有高信度。</p></div>
+<div class="card"><h4>測驗難度</h4><p>難度適中可擴大分數變異；太難或太易都不利鑑別。</p></div>
+<div class="card"><h4>客觀性</h4><p>評分程序越標準化，評分者影響越小，信度越高。</p></div>
+</div>
+<h4 style="margin:22px 0 10px;font-size:19px">信度的類型：依誤差來源選擇估計方法</h4>
+<div class="g2">
+<div class="card"><h4>重測信度（穩定係數）</h4><p>同一批學生接受同一份測驗兩次，以兩次分數的相關代表信度，主要看時間抽樣誤差。間隔以一至兩週較適當，需注意練習效應與累積性成長。適合人格、興趣等穩定特質，不適合快速改變的學習成果。</p></div>
+<div class="card"><h4>複本信度</h4><p>兩份依相同藍本編製的等值測驗（題數、難度、指導語與時限相當）的相關，看內容與時間抽樣誤差。不易受記憶影響，但編製成本高。等值不是題目一樣，而是測量功能相當，例如期中考 A 卷與 B 卷。</p></div>
+<div class="card"><h4>評分者信度</h4><p>適用作文、申論、創造力、實作評量。兩位評分者用 Spearman 等級相關，多位用 Kendall 和諧係數。關鍵在清楚規準與評分者訓練：建立規準、提供範例作品、先共同評分校準，再獨立評分（例：大學申請入學尺規）。</p></div>
+<div class="card"><h4>內部一致性</h4><p>一次施測估計題目間一致性，包含折半信度、庫李信度（KR）、α 係數。</p></div>
+</div>
+<div class="g2" style="margin-top:14px">
+<div class="card"><h4>標準參照的信度</h4><p>常模參照重視分數排序一致；標準參照重視「通過／未通過」分類一致，可用百分比一致性，或以 Cohen κ 係數校正偶然一致。決策焦點：是否達精熟、補救名單是否穩定。</p></div>
+<div class="card"><h4>測量標準誤（SEM）</h4><p>信度係數適合比較測驗品質；測量標準誤適合解釋個人分數。信度越高，測量標準誤越低，可推估真實分數可能的落點。</p><div class="formula">SEM = SD × √(1 − r)</div></div>
+</div>
+<div class="call"><b>標準差與變異數</b>　標準差描述分布的離散程度，數值越大分數越分散（兩班平均相同，標準差可不同）；變異數是標準差的平方，常用於信度、效度與變異分析。</div>
+</div>
+
+<div class="topic"><h3>效度 Validity<small>分數的解釋與用途是否站得住腳</small></h3>
+<div class="split">
+<div class="card"><h4>基本意義與性質</h4><ol><li>效度是測驗能否達到測量目的的程度，是心理與教育測驗最重要的特徵。</li><li>效度不是全有全無，而是程度問題。</li><li>效度是針對特定用途與推論而建立，證據因對象、情境與用途而不同。</li><li>效度係數越接近一，關聯證據越強；建立效度需邏輯分析與實徵證據。</li></ol></div>
+<div class="call" style="margin-top:0"><b>容易誤解</b><br>不是測驗本身有效，而是某分數在某用途上的解釋有效。<br>表面看起來像，不等於有效（表面效度）。<br>信度很高，不等於有效（手術成功，病人死亡）。<br>某情境有效，不等於所有情境有效（手中槌子，所見皆釘）。</div>
+</div>
+<div class="g3" style="margin-top:14px">
+<div class="card"><h4>內容效度</h4><p>又稱取樣、邏輯或內容關聯效度。試題需涵蓋教學目標與教材，常以<b>雙向細目表</b>檢查代表性：列出內容領域、認知層次，檢查題目分布。表面效度不能取代內容效度。</p></div>
+<div class="card"><h4>效標關聯效度</h4><p>又稱實證或統計效度，看測驗分數與外在效標（學業成績、工作表現、教師評定、既有測驗、診斷結果）的相關。效標應具適切、可靠、客觀、可用性。</p><p><b>預測效度</b>：預測未來表現，間隔越長相關常下降。<b>同時效度</b>：估計目前表現，最需注意效標混淆。</p></div>
+<div class="card"><h4>構念效度</h4><p>構念是無法直接觀察、需以具體指標間接反映的抽象概念。流程：界定構念 → 設計題目 → 提出與其他變項關係的預測 → 蒐集多種證據。方法：內部一致性、外在效標、團體差異、因素分析、多特質多方法矩陣。</p><p><b>聚斂效度</b>：不同方法測相同特質應高相關。<b>區辨效度</b>：相同方法測不同特質應低相關。</p></div>
+</div>
+<div class="g2" style="margin-top:14px">
+<div class="card"><h4>內在效度：因果推論可信嗎</h4><p>干擾變項越少，內在效度越高。常見威脅：成熟與臨時事故、測驗與工具變化、統計迴歸與選樣誤差、亡佚與處理擴散。質性語境對應「可信度」。</p></div>
+<div class="card"><h4>外部效度：能用到我的班級嗎</h4><p>母體效度（樣本能否代表母體）、生態效度（情境能否轉換）。質性語境對應「可轉換性」。</p></div>
+</div>
+<div class="targets" aria-label="信度與效度的射擊靶心比喻">
+<figure><svg viewBox="0 0 120 120" role="img" aria-label="集中且在靶心"><circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="38" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="22" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="9" fill="#0066ff"/><g fill="currentColor"><circle cx="57" cy="58" r="4"/><circle cx="63" cy="61" r="4"/><circle cx="59" cy="64" r="4"/><circle cx="62" cy="56" r="4"/></g></svg><figcaption>集中在靶心<br><b>有信度、有效度</b></figcaption></figure>
+<figure><svg viewBox="0 0 120 120" role="img" aria-label="集中但偏離靶心"><circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="38" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="22" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="9" fill="#0066ff"/><g fill="currentColor"><circle cx="86" cy="32" r="4"/><circle cx="91" cy="35" r="4"/><circle cx="88" cy="38" r="4"/><circle cx="84" cy="36" r="4"/></g></svg><figcaption>集中但偏離<br><b>有信度、效度不足</b></figcaption></figure>
+<figure><svg viewBox="0 0 120 120" role="img" aria-label="分散在靶心周圍"><circle cx="60" cy="60" r="54" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="38" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="22" fill="none" stroke="currentColor" stroke-width="1"/><circle cx="60" cy="60" r="9" fill="#0066ff"/><g fill="currentColor"><circle cx="30" cy="40" r="4"/><circle cx="92" cy="72" r="4"/><circle cx="48" cy="96" r="4"/><circle cx="80" cy="24" r="4"/></g></svg><figcaption>四處分散<br><b>信度低，效度必受限</b></figcaption></figure>
+<figure><svg viewBox="0 0 120 120" role="img" aria-label="信度是效度的必要條件"><rect x="8" y="30" width="104" height="60" rx="8" fill="none" stroke="currentColor" stroke-width="1"/><text x="60" y="56" text-anchor="middle" fill="currentColor" font-size="12" font-family="Inter,Noto Sans TC,sans-serif">可靠不必然有效</text><text x="60" y="76" text-anchor="middle" fill="#0066ff" font-size="12" font-weight="700" font-family="Inter,Noto Sans TC,sans-serif">有效必須可靠</text></svg><figcaption>效度係數 ≤<br><b>信度係數的平方根</b></figcaption></figure>
+</div>
+<div class="call"><b>信度與效度的關係</b>　信度是效度的必要條件；信度高，效度不一定高；信度低，效度一定受限；效度係數不會大於信度係數的平方根。</div>
+</div>
+
+<div class="topic"><h3>常模與標準分數</h3>
+<div class="g2">
+<div class="card"><h4>常模</h4><p>特定參照團體在測驗上的平均表現，可表明個人在團體中的相對位置。只知道原始分數不足以判斷好壞，例如考八十五分是否好，需參照班級或常模團體。</p><p>類型：全國性、地區性、特殊團體常模。適切性三原則：<b>新近性、代表性、與施測對象相似性</b>。</p></div>
+<div class="card"><h4>百分等級</h4><p>將團體分成一百等分，表示某分數以下包含多少百分比的人。容易理解、可跨測驗解釋，但單位不相等，不宜直接加減。</p></div>
+</div>
+<div class="g3" style="margin-top:14px">
+<div class="card"><h4>Z 分數</h4><p>原始分數離平均數幾個標準差。平均 0、標準差 1，缺點是有負數與小數。</p><div class="formula">Z = (X − M) ÷ SD</div></div>
+<div class="card"><h4>T 分數</h4><p>平均 50、標準差 10，避免負數與小數。</p><div class="formula">T = 10Z + 50</div></div>
+<div class="card"><h4>標準九</h4><p>轉成一至九等級，平均約 5、標準差接近 2，常用於性向與成就測驗。</p></div>
+</div>
+<div class="card" style="margin-top:14px"><h4>測驗分數的解釋：比計算更重要</h4><ol><li>解釋者應了解測驗性質與功能</li><li>分數應保密，避免標籤化學生</li><li>應參考其他資料，不只看單一分數</li><li>以可信範圍解釋（回到測量標準誤），避免只給一個數字</li><li>對低分者的解釋應更謹慎</li></ol></div>
+</div>
+
+<div class="quizhead"><h3>考古題練習｜信度、效度與結果解釋</h3><div class="tools"><span class="score" data-score="h2"></span><button class="btn" data-reset="h2">重新作答</button></div></div>
+<div class="qs" data-quiz="h2"></div>
+</div></section>
+
+<!-- ================= HOUR 3 ================= -->
+<section class="hour" id="h3"><div class="wrap">
+<div class="head"><div class="big">第三小時</div><div><h2>教學評量的類型與多元評量</h2><p class="lead">從測驗用途轉向課堂評量設計，讓評量回到真實表現與課程脈絡。</p></div></div>
+
+<div class="topic"><h3>評量的功能與測驗分類</h3>
+<div class="g4">
+<div class="card"><h4>安置</h4><p>依測量結果給予適當編班或分組。</p></div>
+<div class="card"><h4>改進</h4><p>了解學生學習與自己的教學效果，修正目標、方法或內容。</p></div>
+<div class="card"><h4>診斷</h4><p>找出學習困難所在，採用適當補救教學。</p></div>
+<div class="card"><h4>激勵</h4><p>學生透過評量結果了解自己的進步。</p></div>
+</div>
+<div class="split" style="margin-top:14px">
+<div class="card"><h4>測驗分類：分類標準不同，意義不同</h4><ol><li>依教育目標：認知（智力、性向、成就）、情意（人格、興趣、態度）、動作技能（多以實作進行）</li><li>依標準化程度：標準化測驗（有常模、信效度資料，適合跨班跨區比較）與教師自編測驗（貼近課堂，需注意命題品質）</li><li>依試題類型：選擇反應與建構反應</li><li>依分數解釋：常模參照與標準參照</li><li>依反應形態：最大表現（最佳能力）與典型表現（平常傾向）</li></ol></div>
+<div class="call" style="margin-top:0"><b>教學重點</b>　不要只問這是什麼測驗，要問它為何而測、如何解釋、用於什麼決策。</div>
+</div>
+</div>
+
+<div class="topic"><h3>依目的與解釋區分教學評量</h3>
+<p>評量用來了解行為改變是否達預期教學結果。設計三步驟：確定教學目標 → 細列具體學習結果 → 設計評量技術。</p>
+<div class="g4">
+<div class="card"><h4>安置性評量</h4><p>教學前評估起點行為，確認先備知識與技能。</p></div>
+<div class="card"><h4>形成性評量</h4><p>教學中提供連續性回饋，協助師生修正學習。</p></div>
+<div class="card"><h4>診斷性評量</h4><p>針對持續的學習困難找原因，作為補救與輔導依據。</p></div>
+<div class="card"><h4>總結性評量</h4><p>單元或課程結束時實施（週考、月考、期末考），確認目標達成與評定成績。</p></div>
+</div>
+<div class="g2" style="margin-top:14px">
+<div class="card"><h4>常模參照評量</h4><p>與他人比較，強調相對位置，常以百分等級、標準分數表示。目的在區分程度，適用分班、甄選、總結性比較。</p></div>
+<div class="card"><h4>標準參照評量</h4><p>依教學前設定的標準判斷精熟程度，常以「精熟、待加強」表示。適用形成性、診斷與補救教學，例：國中教育會考。</p></div>
+</div>
+<div class="call"><b>設計提醒</b>　目的不同，題目難度、取樣範圍與分數解釋也應不同。</div>
+</div>
+
+<div class="topic"><h3>三環評量理論<small>Lorna Earl</small></h3>
+<p>評量不僅是考驗結果，更是促進學習的手段。三環交織互動，平衡教學、評量與反思。</p>
+<div class="g3">
+<div class="card"><h4>促進學習的評量 AfL</h4><p>Assessment for Learning，形成性。教學中以隨堂提問、回饋了解困難，隨時調整教學。</p></div>
+<div class="card"><h4>評量即學習 AaL</h4><p>Assessment as Learning，後設認知。學生透過自省、同儕互評、反思，主動監控學習，學會如何學習。</p></div>
+<div class="card"><h4>學習成果的評量 AoL</h4><p>Assessment of Learning，總結性。單元或學期末確認是否達到目標，作為升學、安置依據。</p></div>
+</div>
+</div>
+
+<div class="topic"><h3>增進評量效果的途徑</h3>
+<div class="g2">
+<div class="card"><h4>符合教學目標</h4><p>評量應與教學目標密切配合，兼顧認知、技能和情意三領域。</p></div>
+<div class="card"><h4>兼顧形成與總結評量</h4><p>不只重視月考、期末考，也不能過分強調標準答案，要瞭解學生思考的過程。</p></div>
+</div>
+<div class="g3" style="margin-top:14px">
+<div class="card"><h4>標準必須明確</h4><p>需要理解學生的難點。</p></div>
+<div class="card"><h4>題意必須清楚</h4><p>避免學生因讀不懂題目而失分。</p></div>
+<div class="card"><h4>答案儘量沒有爭議</h4><p>確保正確答案唯一。</p></div>
+</div>
+</div>
+
+<div class="topic"><h3>替代性（變通性）評量</h3>
+<p>著重評量與教學相互配合，重視問題解決、思考與真實應用，強調課程本位與多元證據。核心轉向：從選出正確答案，轉向展示理解、應用與反省。</p>
+<div class="g3">
+<div class="card"><h4>真實評量</h4><p>教學即評量，評量即教學。在真實或近真實任務中，透過觀察、談話與作品蒐集證據。形式：紙筆工作、表演或展示、作品集。</p></div>
+<div class="card"><h4>實作評量</h4><p>要求學生在自然或建構情境完成指定工作，觀察過程與成果。接近真實生活、能診斷技能，但費時費力、評分客觀性較難，需清楚規準。可用 GRASPS 建構表現任務。</p></div>
+<div class="card"><h4>學習檔案（卷宗）評量</h4><p>有系統蒐集學生作品，觀察努力、進步與成就；強調學生反省與自我評鑑。類型：展示、描述性、評估性、進步卷宗。</p></div>
+</div>
+<div class="g2" style="margin-top:14px">
+<div class="card"><h4>實作評量的類型</h4><ol><li>紙筆實作：模擬情境中應用知識</li><li>辨認測驗：以實物為刺激，說明名稱、功能或錯誤</li><li>結構化實作：同一標準情境，量化程序與精確度</li><li>模擬與作品樣本：作品樣本真實性最高</li></ol></div>
+<div class="card"><h4>實作評量的限制</h4><p>三種誤差來源直接影響信度與效度：</p><ol><li>偏見（bias）</li><li>月暈效應（halo effect）</li><li>評量次數過少</li></ol></div>
+</div>
+<div class="card" style="margin-top:14px"><h4>課程本位評量 CBA</h4><p>評量內容來自正在教的課程，持續且頻繁蒐集學習表現，目的在即時調整教學與補救，特別適合標準參照與形成性決策。實務：設定課程目標 → 設計短測或表現任務 → 定期記錄進展 → 依資料調整教學。</p></div>
+</div>
+
+<div class="topic"><h3>素養導向評量與情境判斷測驗</h3>
+<div class="g2">
+<div class="card"><h4>素養導向紙筆測驗的兩項要素</h4><ol><li><b>佈題強調真實的情境與真實的問題</b>：應用知識與技能解決真實情境脈絡中的問題，盡可能接近日常生活或學術探究中會問的問題。</li><li><b>評量強調核心素養、學科本質及學習重點</b>：跨領域核心素養（符號運用、多元表徵、資訊媒體識讀、系統性思考），以及「學習表現」和「學習內容」的結合。</li></ol><p class="note">在素養導向教學中，教師該問學生或學生該問自己的問題，就是好的素養導向試題。</p></div>
+<div class="card"><h4>情境判斷測驗 SJT</h4><p>要求受測者在特定情境下，就個人經驗或態度對不同選項進行判斷。問法包含「應會」（你應當採用何種方式因應）與「將會」（你將會採用何種方式因應）。優勢在於掌握情境的生態效度，以及較佳的預測力。範例：學校歸屬感情境判斷測驗。</p></div>
+</div>
+</div>
+
+<div class="topic"><h3>評量尺規 Rubric</h3>
+<p>從多元評量到評量尺規：因應目標提問，發展統整有次序的學習活動，以多元評量連結學習重點與目標。</p>
+<div class="g2">
+<div class="card"><h4>兩種類型</h4><p><b>整體型 Rubric</b>：給一個總體等第，例如口頭報告。</p><p><b>分析型 Rubric</b>：分向度給分，例如問題解決能力、實驗書面作業、小組報告評分規準。</p></div>
+<div class="card"><h4>用 AI 協助草擬尺規（範例提示）</h4><p>你是小學 3 年級的老師，請依照［］中的內容，設計評分表。包含優秀、良好、普通、尚可、待加強等五個等第，以及理解程度、歌唱流利、記憶單字、了解含義等面向。［傳統魯凱族語 su milrikingiku 童謠教學……］</p><button class="btn" data-copy="你是小學3年級的老師，請依照[]中的內容，設計評分表。包含優秀、良好、普通、尚可、待加強等五個等第，以及理解程度、歌唱流利、記憶單字、了解含義等面向。[請貼上教學內容]">複製提示詞</button></div>
+</div>
+</div>
+
+<div class="quizhead"><h3>考古題練習｜評量類型與方法</h3><div class="tools"><span class="score" data-score="h3"></span><button class="btn" data-reset="h3">重新作答</button></div></div>
+<div class="qs" data-quiz="h3"></div>
+</div></section>
+
+<!-- ================= HOUR 4 ================= -->
+<section class="hour" id="h4"><div class="wrap">
+<div class="head"><div class="big">第四小時</div><div><h2>試題分析與考古題實作</h2><p class="lead">讓每一題成為改進教學與命題的證據，再用歷屆綜合題練習把概念用在幼兒園情境。</p></div></div>
+
+<div class="topic"><h3>試題分析的功能</h3>
+<div class="split">
+<div class="card"><ol><li>提供回饋給學生：知道每題表現與正確答案</li><li>提供回饋給教師：掌握學生學習困難</li><li>提供改進課程的依據</li><li>增進教師命題技巧</li><li>檢查題目難度、缺陷與誘答項有效性</li></ol></div>
+<div class="call" style="margin-top:0"><b>關鍵問題</b><br>題目的功能是否如預期？<br>題目是否能區分學生程度？<br>每個選項是否發揮作用？</div>
+</div>
+<div class="g3" style="margin-top:14px">
+<div class="card"><h4>難度 P</h4><p>依總分排序，取高分組與低分組（常取前後 27%）。P 越大，題目越容易。宜接近 .50，可接受範圍常為 .40 到 .70。</p><div class="formula">P = (P<sub>H</sub> + P<sub>L</sub>) ÷ 2</div></div>
+<div class="card"><h4>鑑別度 D</h4><p>區分能力高低的作用大小，介於 −1 到 +1，越高越好，宜在 .25 以上；負值表示反向作用，應檢討或淘汰。</p><div class="formula">D = P<sub>H</sub> − P<sub>L</sub></div></div>
+<div class="card"><h4>選項有效性</h4><p>不正確選項至少應吸引部分低分組學生，且低分組選擇人數應多於高分組。若高分組被誘答項吸引，需檢查題意或答案唯一性。</p></div>
+</div>
+<div class="card" style="margin-top:14px"><h4>統計相關提醒</h4><p>相關：檢查兩變項關係。迴歸：以自變項預測依變項。共變數分析：控制共變項降低誤差。因素分析：找出資料結構。卡方：檢查類別資料關係。</p></div>
+</div>
+
+<div class="topic"><h3>動手算：試題分析小工具</h3>
+<p>輸入一題的高分組、低分組人數與答對人數，立即算出難度與鑑別度。</p>
+<div class="calc">
+<div><label for="nH">高分組人數</label><input id="nH" type="number" min="1" value="27" inputmode="numeric"></div>
+<div><label for="rH">高分組答對人數</label><input id="rH" type="number" min="0" value="20" inputmode="numeric"></div>
+<div><label for="nL">低分組人數</label><input id="nL" type="number" min="1" value="27" inputmode="numeric"></div>
+<div><label for="rL">低分組答對人數</label><input id="rL" type="number" min="0" value="9" inputmode="numeric"></div>
+</div>
+<div class="out">
+<div class="card"><h4>難度 P</h4><div class="v" id="vP">–</div><div class="bar"><i id="bP"></i></div><p id="tP" class="note"></p></div>
+<div class="card"><h4>鑑別度 D</h4><div class="v" id="vD">–</div><div class="bar"><i id="bD"></i></div><p id="tD" class="note"></p></div>
+</div>
+</div>
+
+<div class="topic"><h3>綜合題實作<small>歷屆教資考非選擇題，無官方參考答案，供課堂討論</small></h3>
+<div class="qs" id="open"></div>
+</div>
+</div></section>
+
+<!-- ================= RESOURCES ================= -->
+<section class="hour" id="res"><div class="wrap">
+<div class="head"><div class="big">延伸</div><div><h2>影片與資源</h2><p class="lead">投影片中引用的影片與網站。</p></div></div>
+<div class="g2">
+<div class="links">
+<a href="https://www.youtube.com/watch?v=nKMrFBH-og4">開瑄國小公開課暨佐藤學國際學術研討會（2016 金門）<span>6:40 說課｜9:20–16:13 公開課｜16:16 共同議課｜23:38 佐藤學｜34:31 專題講座</span></a>
+<a href="https://www.parenting.com.tw/article/5031637">教育大師佐藤學：真正的教育是所有人一起學習<span>親子天下</span></a>
+<a href="https://www.youtube.com/watch?v=saEnf9rSN04">打造前導學校<span>YouTube</span></a>
+<a href="https://news.cts.com.tw/unews/campus/202105/202105262044296.html">分級制度下的破口：非山非市學校難擺脫資源困境<span>華視新聞</span></a>
+<a href="https://www.youtube.com/watch?v=vWZ6n1zp4JY">全球化的學生<span>YouTube</span></a>
+<a href="https://www.junyiacademy.org/junyi-teacher-resources/new-topic-1062/new-topic-1511/v/JU_Xd8BkNIk">苗栗卓蘭實中曾佳偉老師獨白（公開課說課）<span>均一教育平台，0:00–3:37</span></a>
+</div>
+<div class="links">
+<a href="https://www.youtube.com/watch?v=cR4qh2gA7xU">迷思概念：平行四邊形面積<span>YouTube</span></a>
+<a href="https://www.youtube.com/watch?v=C3LCotWT_Zk&amp;t=1018s">數學學思達：第一次公開課<span>0:00–7:00；自學 → 思考 → 討論 → 表達 → 統整</span></a>
+<a href="https://www.youtube.com/watch?v=NYjvRFsnOpI">評量的基本概念（第四節導入影片）<span>YouTube</span></a>
+<a href="https://www.youtube.com/watch?v=igFpzprDwMo">評量標準必須明確：理解學生的難點<span>YouTube</span></a>
+<a href="https://www.youtube.com/watch?v=cx4B-VjFgOc">題意必須清楚<span>YouTube</span></a>
+<a href="https://www.ece.moe.edu.tw/ch/preschool/course/curriculum_framework/cf_1/">幼兒園教保活動課程大綱<span>教育部幼兒園教保資訊網</span></a>
+<a href="https://sites.google.com/mail.ntcu.edu.tw/diff/%E9%A6%96%E9%A0%81">學生類型 × 教學設計的差異化教學<span>Google 協作平台</span></a>
+<a href="https://sites.google.com/mail.ntcu.edu.tw/eva/%E9%A6%96%E9%A0%81">幼保核心素養評量指標<span>Google 協作平台</span></a>
+</div>
+</div>
+</div></section>
+
+<footer><div class="wrap">
+<p>考古題出自 112–115 年度高級中等以下學校及幼兒園教師資格考試（幼兒園類科「課程教學與評量」）及投影片中引用的教甄試題；選擇題答案依公布之參考答案。非選擇題與綜合題未公布參考答案，請作為討論材料。</p>
+<p>作答紀錄與文字只存在這台裝置的瀏覽器中。<a href="#top">回到首頁 ↑</a></p>
+</div></footer>
+
+<script>
+{
+const Q={
+h1:[
+{s:"109 中區教甄　國小教育學科",t:"提出教學目標、起點行為、教學活動、學習評量為教學設計四要素的是哪一位學者？",o:["葛雷瑟(R. Glaser)","布魯納(J. Bruner)","蓋聶(R. Gagne)","赫爾巴特(J. F. Herbart)"],a:0},
+{s:"112 教資考　第 1 題",t:"下列哪一項教學策略屬於行為主義觀點的應用？",o:["教學鷹架","編序教學","協同教學","合作學習"],a:1},
+{s:"112 教資考　第 7 題",t:"小奇老師在規劃「我們的社區」主題前，先去社區進行踏查，蒐集社區中可做為教學資源的人、事、物，此作為符合下列哪一項教學原則？",o:["準備原則","類化原則","社會化原則","同時學習原則"],a:0},
+{s:"114 教資考　第 11 題",t:"小哲老師教大班幼兒踢球射門，將課程分成三階段，第一階段，先教幼兒以腳尖停球；第二階段，讓幼兒盤球前進；第三階段，踢球射門。此教學主要考慮下列哪一項原則？",o:["準備原則","社會化原則","同時學習原則","個別差異原則"],a:0},
+{s:"112 教資考　第 12 題",t:"大班幼兒抱怨積木區的人太多，吳老師請幼兒思考改善的方法，幼兒提出可以把積木區變大，老師追問如何把積木區變大，幼兒們說可以把旁邊的音樂區收起來，因為都沒有人去玩，也有人提出限制人數為 3 人。但大家認為人太少不好玩，決定擴大積木區。空間調整一陣子後，老師邀請幼兒討論使用情形，這次幼兒說空間夠大，但是積木不夠用，老師再次請幼兒思考改善的方法。以上吳老師採用何種教學方法？",o:["角色扮演","觀察學習","問題教學","示範教學"],a:2},
+{s:"113 教資考　第 9 題",t:"為了讓小班幼兒正確安全地使用剪刀並培養精細動作能力，老師於團體討論時間實際操作及說明剪刀的使用方法後，請幼兒到美勞區剪十條長紙條並進行創作。老師運用了下列哪些教學法？\n甲、討論教學法　乙、發表教學法　丙、練習教學法　丁、示範教學法",o:["甲乙","甲丁","乙丙","丙丁"],a:3},
+{s:"113 教資考　第 14 題",t:"老師想利用提問來搜集班上幼兒對「形狀」的概念，下列何者較符合布魯姆(B. Bloom)的認知層次中「分析」(analyze)層次？",o:["這個東西是什麼形狀","怎麼用色紙摺出一個三角形","這一堆積木中，哪一個是三角形","分享三角形和正方形有什麼不同"],a:3},
+{s:"114 教資考　第 14 題",t:"依據布魯姆(B. Bloom)認知領域目標的層次，下列有關幼兒故事教學的目標層次，何者符合由低至高的順序？\n甲、能分析故事中角色的特質\n乙、能合理的改編和創編完整的故事\n丙、能用圖卡排出故事情節發展的順序\n丁、能用自己的方式重述故事的主要內容",o:["甲丁乙丙","丙丁甲乙","丁乙甲丙","丁丙甲乙"],a:1},
+{s:"113 教資考　第 11 題",t:"下列老師的做法，何者最符合社會建構論的教學理念？",o:["老師展示並稱讚小明建構的複雜軌道後，讓其他幼兒仿效完成各自的軌道","小珊在積木區計劃獨自搭建彈珠軌道，嘗試了一陣子但不得其法，很生氣，老師去關心她並了解其生氣的原因","小彤屢屢推倒同學的積木作品，老師溝通數次未果，因此停止小彤進學習區的權利，並請其為自身的行為進行反思","小華用積木搭建橋樑時一直倒，老師請班上的積木高手小敏加入一起蓋，小華因此學到搭建時要考慮結構的平衡"],a:3},
+{s:"115 教資考　第 18 題",t:"有關維高斯基(L. Vygotsky)所提出幼兒私語(private speech)概念在教學上的應用，下列何項正確？",o:["老師一邊示範綁鞋帶，一邊說明綁鞋帶的技巧","鼓勵幼兒搭積木前在腦中安靜思考，再畫出設計圖","在教室中規劃語文區，提供各類圖畫書，並與幼兒進行對話式閱讀","聆聽幼兒操作教具時喃喃自語的內容，以作為接下來引導幼兒的參考"],a:3},
+{s:"114 教資考　第 25 題",t:"老師說完《小波在哪裡？》的故事後，問：「剛剛小波媽媽去哪些地方找小波呢？」接著整理幼兒的回答，並以鏈形圖幫助幼兒看到事件的發展歷程。下列哪位學者的理論最適合說明此教學原則？",o:["韋納(B. Weiner)的歸因論","史金納(B. Skinner)的逐步塑造","奧蘇貝爾(D. Ausubel)的有意義的學習","陶倫斯(E. P. Torrance)的創造思考教學"],a:2},
+{s:"112 教資考　第 25 題",t:"有關布魯納(J. Bruner)和奧蘇貝爾(D. Ausubel)的教學觀點，下列哪些敘述正確？\n甲、兩者皆主張減少被動的機械式學習\n乙、前者重視講解教學方式；後者重視啟發教學方式\n丙、兩者皆主張教學應促成意義化概念的取得，使遷移、保留及學習動機最大化\n丁、前者認為教師應提供學習者組織過的訊息；後者認為應引導學習者去組織訊息、發掘關係",o:["甲乙","甲丙","乙丁","丙丁"],a:1},
+{s:"114 教資考　第 24 題",t:"老師不勉強小明吃番茄，而是先了解他不愛吃番茄的原因。接著，老師規劃幼兒一起種番茄，體驗從種植、照顧、收成，到製作成美味餐點共享，期間鼓勵幼兒分享相關經驗。此做法最符合下列何項敘述？",o:["先基於人本學派，強調接納幼兒感受；後基於建構學派，透過體驗活動引導學習","先基於人本學派，強調接納幼兒感受；後基於行為學派，強調建立幼兒良好習慣","先基於認知學派，強調幼兒認知發展；後基於建構學派，透過體驗活動引導學習","先基於認知學派，強調幼兒認知發展；後基於行為學派，強調建立幼兒良好習慣"],a:0},
+{s:"115 教資考　第 21 題",t:"大班林老師發現幼兒對「買東西」充滿興趣，常在學習區模仿店員或顧客挑選物品和結帳，因此引導幼兒討論商品的製作、標價及結帳等問題。上述課程設計較符合下列何種課程理論取向？",o:["以教師講述與示範為主的行為主義取向","強調知識結構與學科邏輯的學科中心取向","以幼兒經驗和疑惑為起點，透過實作與反思以建構學習的經驗主義取向","依照主題活動，引導幼兒覺察市場與商品間的問題，符合社會重建取向"],a:2}
+],
+h2:[
+{s:"112 中區教甄　幼兒園",t:"再測信度是標準化測驗常用的一種信度檢驗方法，採用此方法時，前後兩次施測之間隔時間，下列何者最為適切？",o:["同一天","隔兩天","隔兩週","隔兩個月"],a:2},
+{s:"教甄　教育專業科目",t:"再測信度又稱？",o:["評分者信度","複本信度","穩定係數","庫李信度"],a:2},
+{s:"113 臺南市國小暨學前特教聯合甄選",t:"下列哪一種測驗屬於內部一致性的信度？",o:["再測信度","評分者信度","複本信度","庫李信度"],a:3},
+{s:"心理測驗與評量",t:"下列何者又稱為穩定係數？",o:["再測信度","α係數","折半信度","評分者信度"],a:0},
+{s:"115 教資考　第 23 題",t:"學期末，同一班級的兩位老師想評量幼兒在活動中與他人分工合作的能力，下列何項做法可以得知評量結果的信度？",o:["兩位老師各設計一種評量方法，讓幼兒自行選擇其中一種方法表現","兩位老師用同樣的方法評量全班幼兒一次，再對照兩人的結果是否一致","兩位老師平均分配評量幼兒人數，用同樣的方法評量所分配的幼兒一次","兩位老師用同樣的方法各評量全班幼兒一次，選擇其中表現較佳的一次"],a:1},
+{s:"114 教資考　第 20 題",t:"兩位教師在不同情境下，對同一位幼兒「能運用肢體進行想像創作」的表現所做的評量結果差距很大，後續哪些做法較為適合？\n甲、討論並確認評量的規準是否一致\n乙、進行教學檢討與省思，以確認教學成效\n丙、請幼兒在同樣情境下再做一次，當下討論確認\n丁、另外針對該幼兒設計評量，以確認其典型表現",o:["甲乙","乙丙","丙丁","甲丁"],a:3},
+{s:"113 教資考　第 25 題",t:"老師設計每週一次讓幼兒將自己當週最想分享的事情畫下來，並在當週找時間跟老師說說畫的事件，由老師記錄下來，過程中老師透過提問來引導幼兒注意自己敘說的事件如何可在圖畫中看出來。學期結束前一個月，老師想評量幼兒「用圖像來表達自己想法」的能力，根據以下何種資料進行評估較為適當？",o:["日期最近的一張分享畫","幼兒這學期分享畫中最棒的一張","未來數週幼兒的分享畫，取其平均","學期初及學期末各一張分享畫，取其平均"],a:2},
+{s:"115 教資考　第 25 題",t:"老師試圖解釋幼兒在積木區的觀察資料。下列哪些描述屬於評量結果的解釋？\n甲、將幼兒的學習表現與課程的目標對照\n乙、以能力區間分析幼兒搭建積木的狀況\n丙、呈現複雜精密的積木作品以顯示課程的可行性\n丁、在積木區表現良好之幼兒，推論其在美勞區的表現亦然",o:["甲乙","乙丙","甲丙","丙丁"],a:0}
+],
+h3:[
+{s:"112 教資考　第 2 題",t:"有關幼兒園形成性評量的描述，下列何者正確？",o:["形成性評量著重結果，教學者在過程中，較無法給予幼兒回饋","形成性評量在教學開始前實施，目的是為了診斷出幼兒學習問題","教學者可以透過形成性評量結果來檢視、改進或調整自己的教學","為了評量的客觀性，進行形成性評量時應盡可能與原本課程區隔"],a:2},
+{s:"114 教資考　第 16 題",t:"有關形成性評量(formative assessment)的敘述，下列何者較正確？\n甲、評量內容與課程教學活動相關\n乙、主要用來篩選有學習困難的幼兒\n丙、指教師在教學活動結束後所做的評量\n丁、教師可據以調整課程內容或教學方法",o:["甲乙","甲丁","乙丁","丙丁"],a:1},
+{s:"115 教資考　第 16 題",t:"幼兒園實施學習評量時，下列何項做法較符合「標準參照評量」(criterion-referenced assessment)的精神？",o:["教師於日常活動中持續觀察幼兒的行為表現，並以書面方式記錄其學習歷程","教師事先設定明確的可觀察規準，並依幼兒的學習表現判斷其是否達成該標準","教師蒐集幼兒在一段時間內完成的作品，並整理成個別學習檔案作為評量依據","教師依幼兒的學習成果進行比較，並將全班幼兒區分為高、中、低不同表現層級"],a:1},
+{s:"113 教資考　第 5 題",t:"小班老師在大肌肉活動中安排了循環式體能活動，讓幼兒練習移動性動作的平衡與協調。一個月後，老師想以表現評量的方法評估幼兒身體動作的協調與控制。下列何項做法較適切？",o:["請幼兒畫出走平衡木、跳河石、跳呼拉圈的步驟圖","佈置走平衡木、跳河石、跳呼拉圈活動讓幼兒走、跳","請表現良好的幼兒示範後，問全班幼兒怎樣才能做得好","請幼兒說明如何順利平穩的走平衡木、跳河石、跳呼拉圈"],a:1},
+{s:"112 教資考　第 17 題",t:"陳老師依時間序記錄了中班的小智開學兩個月內的學習表現：\n「小智媽媽在聯絡簿上寫著：小智每天上學前穿衣服和刷牙都要我一直催。」\n「小智一早進班老師提醒一次後，就自行完成了所有需要做的事。」\n「學習區時間結束，小智收好了自己玩的拼圖，看到積木區的積木沒排整齊，走過去幫忙重新整理。」\n「小智排隊去上廁所時跟老師說，今早我是自己刷牙和穿衣服，不用媽媽叫我。」\n「戶外活動後，小智依照洗手五步驟把手洗乾淨。」\n下列哪些敘述較吻合陳老師的作法？\n甲、是在進行表現評量　乙、評量資料來源多元　丙、是在進行總結性評量　丁、以計次方式收集評量資料　戊、試圖評量的是小智自主管理的素養",o:["甲乙丁","甲乙戊","乙丙丁","丙丁戊"],a:1},
+{s:"114 教資考　第 21 題",t:"有關檔案評量(portfolio assessment)的敘述，下列何者正確？",o:["較適用於發展正常的幼兒","屬於形成性評量，而非總結性評量","常用於比較個別幼兒與其他幼兒的表現","可評量個別幼兒的認知、技能發展與學習風格"],a:3},
+{s:"113 教資考　第 15 題",t:"老師在評量幼兒 1 至 10 點數能力時，發現四歲的小勳無法正確說出撲克牌花色圖案的數量。於是帶著小勳一邊將木珠一對一的放在撲克牌的花色圖案上，一邊點數。進行數次後，再請小勳自己抽牌並點數，此時小勳皆能點數正確。老師所進行的是下列哪一種評量方式？",o:["動態評量(dynamic assessment)","檔案評量(portfolio assessment)","生態評量(ecological assessment)","診斷性評量(diagnostic assessment)"],a:0},
+{s:"112 教資考　第 18 題",t:"朱老師觀察幼兒運用牛奶盒、瓶蓋、吸管等素材創作車、船、飛機的歷程，以《幼兒學習評量手冊》評量幼兒「想像創造」的核心素養。下列哪些作為較為適切？\n甲、在歷程中進行動態評量　乙、鼓勵幼兒以交通工具進行創作　丙、可分析幼兒運用視覺藝術元素的情形　丁、需了解該作品的創作過程對幼兒的意義",o:["甲丙","甲丁","乙丙","丙丁"],a:1},
+{s:"115 教資考　第 8 題",t:"有關使用檢核表(checklist)進行評量的敘述，下列何項不正確？",o:["可顯現行為出現的頻率","明確列出須檢核的行為","難以呈現幼兒行為表現的歷程","不適用於評量幼兒社會互動能力"],a:0},
+{s:"114 教資考　第 2 題",t:"教師想知道幼兒對學習區的喜好與使用頻率，作為初步改進學習區教學的依據，下列何項做法較能提供具體訊息？",o:["採軼事紀錄法記錄幼兒在學習區的學習表現","設計檢核表蒐集幼兒選擇的學習區及進行的活動","以評定量表對幼兒在學習區的學習表現進行評分","下班後書寫教學日誌，天天省思幼兒在學習區中的表現"],a:1},
+{s:"114 教資考　第 12 題",t:"小英為幼幼班新生，每日早上家長離開幼兒園後，都會獨自哭泣一段時間才停止，之後直到放學都沒有哭。老師想了解小英的分離焦慮情形，以找出適當的輔導方式。下列哪些蒐集資料的方法較適合？\n甲、檢核表(checklists)　乙、時間取樣(time sampling)　丙、事件取樣(event sampling)　丁、軼事記錄(anecdotal records)",o:["甲乙","甲丁","乙丙","丙丁"],a:3},
+{s:"115 教資考　第 6 題",t:"教師經常與家長透過非正式的談話、家訪或請他們評量自己的孩子。下列哪些描述較能適切說明「從家長處蒐集資料」的意義？\n甲、家長的經驗可以增加教師對幼兒的了解\n乙、可以獲得幼兒在園外的行為或語言差異的資訊\n丙、作為驗證教師在幼兒園的觀察是否正確的依據\n丁、可以用於比較家庭教養方式對幼兒發展的影響",o:["甲乙","乙丙","甲丁","丙丁"],a:0},
+{s:"113 教資考　第 19 題",t:"小班老師每日帶幼兒逛校園，引導幼兒觀察並討論園內不同植物的葉子和花。一段期間後，老師請幼兒用口語描述和圖畫呈現，分享自己喜歡的一種植物和其特徵。下列哪一個評量指標最符合老師的活動及評量目的？",o:["能運用口語表達想法或情感","能注意且理解周遭的文化訊息","能透過視覺藝術素材進行創作","能注意且理解周遭的自然現象訊息"],a:3},
+{s:"115 教資考　第 20 題",t:"星空班老師在完成統整性主題課程學習指標的規劃後，想同步設計幼兒的學習評量。有關主題活動的學習評量設計原則，下列敘述何項正確？",o:["利用發展篩檢之評量項目進行主題課程之評量","每一個主題活動皆需有跨領域的學習指標與評量項目","所有的學習指標都需要進行評量，藉以確認幼兒達成所有的學習指標","評量項目可來自學習指標，但須將動詞保留，名詞改成與主題相關內容"],a:3},
+{s:"115 教資考　第 3 題",t:"依據《幼兒園教保活動課程－幼兒學習評量手冊》，評量指標「能調整自己的想法、情緒或行為，以符合規範」屬於下列何項核心素養？",o:["關懷合作","自主管理","表達溝通","覺知辨識"],a:1},
+{s:"115 教資考　第 22 題",t:"小雲老師讓幼兒用皮球練習運球，發現大部分幼兒能定點拍球，但只要邊走邊拍球，球就會跑走，無法運球前進。依據《幼兒園教保活動課程－幼兒學習評量手冊》，幼兒的運球表現較符合下列何項？",o:["簡單的肢體動作活動，協調佳，控制不佳","複雜的肢體動作活動，協調佳，控制不佳","簡單的肢體動作活動，協調不佳，控制佳","複雜的肢體動作活動，協調不佳，控制不佳"],a:3}
+]};
+
+const OPEN=[
+{s:"112 教資考　綜合題 4–6",c:"美美老師最近觀察到小英在扮演區和美勞區常常與人爭吵或破壞別人的作品，需要老師去調解；但也觀察到小英在數學區能和別人一起玩桌遊，還會耐心的教不會玩的同學。美美老師想深入並有系統的了解，小英在這些學習區出現的不同行為及其原因。",q:["美美老師推測學習區的環境訊息可能是導致小英出現上述行為的原因。情境中有哪些訊息可以支持美美老師的推論？根據學習區的特性，說明判斷的理由。(6 分)","美美老師想要進一步蒐集資料，以確認自己的推論，下列何種蒐集資料的方法最適合？(A)軼事記錄 (B)時間取樣 (C)事件取樣 (D)評定量表，並說明理由。(2 分)","美美老師確認小英容易受學習區環境訊息的影響，想要進行教學調整。請以(1)美勞區的調整，(2)扮演區的調整，(3)小英情緒覺察能力的引導，各提出一項策略並說明理由。(12 分)"],k:"連結：第三小時 觀察記錄方法（軼事、時間取樣、事件取樣、評定量表）"},
+{s:"113 教資考　綜合題 4–5",c:"樂樂幼兒園的課程設計理念為：提供多元均衡的學習經驗、尊重個別幼兒的自主性。這兩個月以來，老師觀察到班上有些幼兒每天都固定到美勞區用色紙創作。",q:["依據觀察結果，老師想確認是否需調整課程與教學，以符合幼兒園的課程設計理念。試從幼兒行為的原因、課程規劃及幼兒學習情形三個面向，分別說明老師可分析哪些資料，以進行評估。(10 分)","若老師認為需進一步調整課程與教學，請從幼兒園整體課程規劃或學習區規劃兩個面向，提出四項可採取的做法。(10 分)"],k:"連結：第三小時 評量的改進與診斷功能、多元資料來源"},
+{s:"115 教資考　綜合題 4–5",c:"吳老師在參訪其他幼兒園時，發現在組合建構區提供範例圖卡，可以幫助幼兒進行建構。回校後，吳老師也在組合建構區放置相同的範例圖卡，經過一段時間，他發現大部分幼兒會直接拿範例圖卡並照著組合。吳老師為了鼓勵幼兒們自己想和自己做，考慮逐步撤除範例圖卡，他們卻說沒有看範例圖卡就不會做。",q:["吳老師省思在學習區使用範例圖卡的優缺點。試舉出在學習區使用範例圖卡的優點和缺點各三項。(12 分)","吳老師為了提升幼兒組合建構創作的能力，試舉出他從提供到撤除範例圖卡過程中漸進式引導幼兒的四項具體做法。(8 分)"],k:"連結：第一小時 教學程序與回饋、發現式與創造思考教學"},
+{s:"114 教資考　綜合題 4–6",c:"中小班丁老師參加研習後，了解《幼兒園教保活動課程大綱》社會領域中「協商與調整」的重要性，期望幼兒能學習分享，於是設計「玩具日」活動。丁老師計畫讓幼兒先向他人介紹家中帶來的玩具玩法，之後分享玩具。然而實施活動時，許多幼兒拒絕分享自己的玩具；或只將玩具分享給好朋友；或多數幼兒只關注某個玩具，拜託玩具主人讓他玩……。幼兒紛紛告狀：「他都不給我玩！」",q:["各舉出二項幼兒園實施玩具分享日的優點(4 分)及缺點(4 分)。","古德拉(J. Goodlad)認為課程設計包括理想課程、正式課程、知覺課程、運作課程及經驗課程等多層級決策過程。上述情境顯示丁老師未能達到課程目標，導致此現象的關鍵在於哪一個課程層級？(3 分)","針對上題，建議丁老師三項改善做法。(9 分)"],k:"連結：第一小時 教學的一般模式（目標、預估、評鑑時找失敗原因）"}
+];
+
+const L=["A","B","C","D"];
+const store={get(k){try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const ans=store.get("tw-quiz")||{};
+
+function renderQuiz(h){
+const box=document.querySelector(`[data-quiz="${h}"]`);
+box.innerHTML=Q[h].map((q,i)=>`<div class="q" id="${h}-${i}"><span class="src">${esc(q.s)}</span><div class="stem">${i+1}. ${esc(q.t)}</div><div class="opts">${q.o.map((o,j)=>`<button class="o" data-h="${h}" data-i="${i}" data-j="${j}"><span class="k">(${L[j]})</span><span>${esc(o)}</span></button>`).join("")}</div><div class="fb" aria-live="polite"></div></div>`).join("");
+Q[h].forEach((q,i)=>{const v=ans[h+"-"+i];if(v!=null)mark(h,i,v)});
+score(h);
+}
+function mark(h,i,j){
+const q=Q[h][i],el=document.getElementById(h+"-"+i);
+el.querySelectorAll("button.o").forEach((b,k)=>{b.classList.remove("right","wrong");if(k===q.a)b.classList.add("right");else if(k===j)b.classList.add("wrong")});
+const fb=el.querySelector(".fb");
+fb.className="fb "+(j===q.a?"ok":"ng");
+fb.textContent=j===q.a?`答對了！答案是 (${L[q.a]})。`:`你選 (${L[j]})，正確答案是 (${L[q.a]})。`;
+}
+function score(h){
+let n=0,c=0;Q[h].forEach((q,i)=>{const v=ans[h+"-"+i];if(v!=null){n++;if(v===q.a)c++}});
+document.querySelector(`[data-score="${h}"]`).innerHTML=`已答 ${n}／${Q[h].length}　答對 <b>${c}</b>`;
+}
+["h1","h2","h3"].forEach(renderQuiz);
+
+document.addEventListener("click",e=>{
+const b=e.target.closest("button.o");
+if(b){const h=b.dataset.h,i=+b.dataset.i,j=+b.dataset.j;ans[h+"-"+i]=j;store.set("tw-quiz",ans);mark(h,i,j);score(h);return}
+const r=e.target.closest("[data-reset]");
+if(r){const h=r.dataset.reset;if(r.dataset.armed){Object.keys(ans).forEach(k=>{if(k.startsWith(h+"-"))delete ans[k]});store.set("tw-quiz",ans);renderQuiz(h);r.textContent="重新作答";delete r.dataset.armed}else{r.dataset.armed=1;r.textContent="再按一次確認";setTimeout(()=>{if(r.dataset.armed){delete r.dataset.armed;r.textContent="重新作答"}},3000)}return}
+const cp=e.target.closest("[data-copy]");
+if(cp){const t=cp.dataset.copy,done=()=>{cp.textContent="已複製";setTimeout(()=>cp.textContent="複製提示詞",1500)};
+const fall=()=>{const a=document.createElement("textarea");a.value=t;document.body.appendChild(a);a.select();try{document.execCommand("copy")}catch(x){}a.remove();done()};
+if(navigator.clipboard)navigator.clipboard.writeText(t).then(done,fall);else fall()}
+});
+
+// open questions
+document.getElementById("open").innerHTML=OPEN.map((o,i)=>`<div class="oq"><span class="src">${esc(o.s)}</span><div class="ctx">${esc(o.c)}</div><ol>${o.q.map((q,j)=>`<li>${esc(q)}<textarea data-save="open-${i}-${j}" placeholder="寫下你的作答……"></textarea></li>`).join("")}</ol><p class="note">${esc(o.k)}</p></div>`).join("");
+
+const notes=store.get("tw-notes")||{};
+document.querySelectorAll("textarea[data-save]").forEach(t=>{
+const k=t.dataset.save;if(notes[k])t.value=notes[k];
+const grow=()=>{t.style.height="auto";t.style.height=Math.max(96,t.scrollHeight+2)+"px"};grow();
+t.addEventListener("input",()=>{notes[k]=t.value;store.set("tw-notes",notes);grow()});
+});
+
+// calculator
+const ids=["nH","rH","nL","rL"],inp=Object.fromEntries(ids.map(k=>[k,document.getElementById(k)]));
+function calc(){
+const nH=+inp.nH.value,rH=+inp.rH.value,nL=+inp.nL.value,rL=+inp.rL.value;
+if(!(nH>0&&nL>0)||rH<0||rL<0||rH>nH||rL>nL){["vP","vD"].forEach(k=>document.getElementById(k).textContent="–");document.getElementById("tP").textContent="請確認答對人數不超過組內人數。";document.getElementById("tD").textContent="";return}
+const PH=rH/nH,PL=rL/nL,P=(PH+PL)/2,D=PH-PL;
+document.getElementById("vP").textContent=P.toFixed(2);
+document.getElementById("vD").textContent=(D>=0?"":"−")+Math.abs(D).toFixed(2);
+const bP=document.getElementById("bP");bP.style.left="0";bP.style.width=(P*100)+"%";
+const bD=document.getElementById("bD");if(D>=0){bD.style.left="50%";bD.style.width=(D*50)+"%"}else{bD.style.left=(50+D*50)+"%";bD.style.width=(-D*50)+"%"}
+document.getElementById("tP").textContent=`高分組答對率 ${PH.toFixed(2)}，低分組 ${PL.toFixed(2)}。`+(P>.7?"偏容易。":P<.4?"偏困難。":"落在 .40–.70 可接受範圍。");
+document.getElementById("tD").textContent=D<0?"負值：反向作用，應檢討或淘汰。":D>=.4?"鑑別力很好。":D>=.25?"達 .25 以上，可接受。":"鑑別力偏低，建議修題。";
+}
+ids.forEach(k=>inp[k].addEventListener("input",calc));calc();
+
+// nav highlight
+const links=[...document.querySelectorAll("nav.top a")];
+const secs=links.map(a=>document.querySelector(a.getAttribute("href")));
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){const i=secs.indexOf(en.target);links.forEach((l,k)=>l.classList.toggle("on",k===i))}})},{rootMargin:"-40% 0px -55% 0px"});
+secs.forEach(s=>s&&io.observe(s));
+}
+</script>
+</body>
+</html>
